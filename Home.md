@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/mcpfoji.png" alt="MCPFoji Logo">
+<img width="860" height="215" alt="mcpfoji" src="https://github.com/user-attachments/assets/562d53e3-7ca0-48a5-b81f-324e4b712e07" />
 </p>
 
 # Welcome to the MCPFoji Wiki
